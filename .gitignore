@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data — public Kaggle download, kept local
+data/*.csv
+!data/README.md
+
+# Notebook side-effects
+model.png
+*.h5
+*.keras
