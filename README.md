@@ -2,7 +2,7 @@
 
 **A challenger-bank credit-decision audit and risk model — reverse-engineering an incumbent's approval rule from 5,000 past decisions, then testing whether the applicants it rejects would actually have repaid.**
 
-MSc Business Analytics group coursework (SMM284, Bayes Business School) — a 4-person team project. The analysis, modelling and write-up are the team's; the dataset is the public Kaggle *Loan Risk Prediction* set.
+MSc Business Analytics group coursework— a 4-person team project. The analysis, modelling and write-up are the team's; the dataset is the public Kaggle *Loan Risk Prediction* set.
 
 ---
 
@@ -188,4 +188,4 @@ Group 8, SMM284 coursework, MSc Business Analytics, Bayes Business School (City,
 
 Dataset: public Kaggle *Loan Risk Prediction* set, not redistributed here.
 
-*Maintainer's note: add one line stating your own contribution before linking this from a CV — e.g. "My contribution: EDA, the model comparison and the fairness audit."*
+
